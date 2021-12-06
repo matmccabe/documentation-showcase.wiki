@@ -14,3 +14,8 @@ The image has to be stored somewhere. Can prepare and upload through code tab.
 
 ![Holiday Card ](https://github.com/matmccabe/documentation-showcase/blob/main/holday%20card.PNG)
 
+## Create Mail Link
+Similar to any other web link, but "mailto" will be included. 
+
+[matmccabe@gmail.com](mailto:matmccabe@gmail.com )
+
