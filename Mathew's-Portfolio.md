@@ -12,3 +12,5 @@ The spacing below requires the "---" most specifically
 The images can be added to the current Wiki. Markdown syntax is as follows: ![image](address/url of image)
 The image has to be stored somewhere. Can prepare and upload through code tab. 
 
+![Holiday Card ](https://github.com/matmccabe/documentation-showcase/blob/main/holday%20card.PNG)
+
