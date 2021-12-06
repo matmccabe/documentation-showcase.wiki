@@ -1,3 +1,14 @@
 # Title of Document
 ## Sub-title
 Here is my documentation 
+
+## Table
+The spacing below requires the "---" most specifically
+
+| column 1 | column 2 | column 3 | 
+--- | --- | --- |
+
+## Create an Image 
+The images can be added to the current Wiki. Markdown syntax is as follows: ![image](address/url of image)
+The image has to be stored somewhere. Can prepare and upload through code tab. 
+
